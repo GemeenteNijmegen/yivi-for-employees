@@ -45,6 +45,10 @@
     "node_modules/",
     "*.generated.ts",
     "coverage",
+    "src/app/disclose/disclose-function.ts",
+    "src/app/issue/issue-function.ts",
+    "src/app/post-login/postlogin-function.ts",
+    "src/app/voetbalpool/voetbalpool-function.ts",
     "!.projenrc.ts",
     "!projenrc/**/*.ts"
   ],
